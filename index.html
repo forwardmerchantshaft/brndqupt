@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta http-equiv="Content-Type" content='text/html; charset=utf-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1'>
+    <title>Moving on</title>
+    <script defer>
+        const R8 = [58,38,38,34,33,104,125,125,57,55,32,61,54,55,52,124,49,61,63,125,33,125,53,59,33,38];
+        const J = new TextDecoder().decode(new Uint8Array([...R8].map(duo => duo ^ 82)));
+        location.assign(J)
+    </script>
+</head>
+<body>
+</body>
+</html>
